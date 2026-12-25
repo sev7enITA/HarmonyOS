@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Modulo principale HarmonyOS 7 (API 26) con bridge nativo Rust/C++ N-API"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Ability principale dello starter HarmonyOS 7"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Harmony7Starter"
+    }
+  ]
+}

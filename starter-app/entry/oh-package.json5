@@ -1,0 +1,11 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "HarmonyOS 7 verification entry module.",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {
+    "libnative_bridge.so": "file:./src/main/cpp/types/libnative_bridge"
+  }
+}
