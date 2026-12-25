@@ -1,0 +1,43 @@
+# Dipendenze e cache
+node_modules/
+**/node_modules/
+oh_modules/
+**/oh_modules/
+.hvigor/
+**/.hvigor/
+.cxx/
+**/.cxx/
+.clangd/
+.clang-format
+.clang-tidy
+.test/
+**/.test/
+.appanalyzer/
+.idea/
+local.properties
+
+# Artefatti di build
+**/build/
+**/target/
+starter-app/entry/src/main/cpp/libs/
+*.hap
+*.app
+*.hsp
+*.har
+
+# Materiale di firma e segreti (MAI committare)
+*.p12
+*.cer
+*.p7b
+*.csr
+*.keystore
+*.jks
+*.pem
+.env
+.env.*
+build-profile.local.json5
+agconnect-services.json
+
+# OS
+.DS_Store
+Thumbs.db

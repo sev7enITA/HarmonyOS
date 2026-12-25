@@ -1,0 +1,6 @@
+{
+  "name": "libnative_bridge.so",
+  "types": "./index.d.ts",
+  "version": "1.0.0",
+  "description": "C++/Rust N-API bridge for HarmonyOS 7."
+}
